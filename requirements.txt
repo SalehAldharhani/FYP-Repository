@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+seaborn
+networkx
+python-igraph
+scikit-learn
+kagglehub
