@@ -9,7 +9,7 @@ This repository holds the Google Colab notebooks for the mid-term report. They e
 
 | Notebook | What it does | Report |
 |---|---|---|
-| `notebooks/01_EDA.ipynb` | Loads the data, class balance overall and per time step, feature statistics, graph overview | Section 3.2, Figure 3.2 |
+| `notebooks/01_EDA.ipynb` | Loads the data, class balance overall and per time step, feature statistics, graph overview | Section 3.2, Figure 3.2 (cell 7) |
 | `notebooks/02_Graph_Statistics.ipynb` | Degree, k-core, radius and diameter, closeness and betweenness with igraph | Section 3.2, Figures 3.3 to 3.8 |
 | `notebooks/03_Threshold_Baseline.ipynb` | Tests 3,135 single-feature threshold rules (165 features x 19 percentiles) on the 46,564 labelled transactions | Sections 4.3 and 5.1, Table 5.1, Figure 4.2 |
 
@@ -17,7 +17,9 @@ This repository holds the Google Colab notebooks for the mid-term report. They e
 
 1. Open a notebook in Google Colab (File > Open notebook > GitHub, or upload the file).
 2. Run the cells in order. Each notebook downloads the dataset from Kaggle with `kagglehub`, so a Kaggle login may be needed the first time.
-3. Figures are saved as PNG files in the Colab file panel.
+3. Figures are saved as PNG files in the Colab file panel. All figures use the same colours as the report: illicit green, licit orange, unknown purple.
+
+Figure 3.1 in the report (the graph of time step 1) was drawn in Gephi, not in these notebooks.
 
 ## Data
 
